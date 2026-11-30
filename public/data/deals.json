@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T03:54:45.187Z",
-  "localHour": 0,
+  "updatedAt": "2026-11-30T18:28:18.932Z",
+  "localHour": 15,
   "summary": {
     "totalPairsEvaluated": 33,
     "bestDeparture": "2027-04-20",
@@ -247,18 +247,6 @@
   },
   "priceHistory": [
     {
-      "timestamp": "2026-11-27T16:13:36.534Z",
-      "displayDate": "27/11",
-      "displayTime": "13:13",
-      "cheapestTotal": 8528,
-      "flightTotal": 7368,
-      "oneWayEst": 926,
-      "latamFare": 911,
-      "golFare": 926,
-      "azulFare": 991,
-      "status": "TARIFA CHEIA (VIGILÂNCIA)"
-    },
-    {
       "timestamp": "2026-11-27T20:08:02.211Z",
       "displayDate": "27/11",
       "displayTime": "17:08",
@@ -382,6 +370,18 @@
       "timestamp": "2026-11-30T03:54:45.187Z",
       "displayDate": "30/11",
       "displayTime": "00:54",
+      "cheapestTotal": 8744,
+      "flightTotal": 7584,
+      "oneWayEst": 953,
+      "latamFare": 938,
+      "golFare": 953,
+      "azulFare": 1018,
+      "status": "TARIFA CHEIA (VIGILÂNCIA)"
+    },
+    {
+      "timestamp": "2026-11-30T18:28:18.932Z",
+      "displayDate": "30/11",
+      "displayTime": "15:28",
       "cheapestTotal": 8744,
       "flightTotal": 7584,
       "oneWayEst": 953,
