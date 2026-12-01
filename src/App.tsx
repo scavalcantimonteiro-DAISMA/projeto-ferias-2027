@@ -138,54 +138,62 @@ const HOTEL_STOPS: HotelSearchStop[] = [
     googleHotelsUrl: buildGoogleHotelsUrl('Foz do Iguaçu', '2027-04-23', '2027-04-26')
   },
   {
-    id: 'cascavel',
-    city: 'Parada 1 na Estrada: Cascavel (PR)',
+    id: 'cascavel-guarapuava',
+    city: 'Parada na Estrada: Guarapuava ou Cascavel (PR)',
     datesLabel: 'Seg 26/04 ➔ Ter 27/04/2027',
     checkin: '2027-04-26',
     checkout: '2027-04-27',
     nights: 1,
-    purpose: 'Sai de Foz após as compras de segunda (~15h) e dirige só 2h (140 km). Terça de manhã: Zoológico Municipal gratuito para as crianças!',
+    purpose:
+      'Para não dirigir 9h direto de Foz a Pomerode com as crianças: durma 1 noite no meio do caminho (Cascavel fica a 2h de Foz; Guarapuava divide a viagem ao meio: 4h30 na segunda + 4h30 na terça até Pomerode).',
     suggestions: [
       {
-        name: 'Hotel Maestro Executive / Cascavel',
-        neighborhood: 'Centro / Próximo à BR-277',
+        name: 'Ibis Guarapuava / Grande Hotel Guarapuava',
+        neighborhood: 'Guarapuava (divide a estrada ao meio)',
         estimatedNote: 'Diária econômica • Café da manhã incluso',
-        highlights: ['Fácil acesso saindo da rodovia', 'Estacionamento para o carro', 'Restaurantes por perto']
+        highlights: ['4h30 de Foz e 4h30 até Pomerode', 'Parque do Lago perto para esticar as pernas', 'Recepção 24h']
       },
       {
-        name: 'Ibis Cascavel / Hotel Plaza',
-        neighborhood: 'Centro',
-        estimatedNote: 'Padrão prático de parada de estrada',
-        highlights: ['Recepção 24h', 'Café da manhã cedo para pegar estrada', 'Perto do Lago Municipal']
+        name: 'Ibis Cascavel / Hotel Maestro',
+        neighborhood: 'Cascavel (só 2h de Foz)',
+        estimatedNote: 'Ideal se quiser dirigir pouco após as compras',
+        highlights: ['Zoológico Municipal gratuito na terça de manhã', 'Perto da BR-277', 'Café da manhã incluso']
       }
     ],
-    bookingUrl: buildBookingUrl('Cascavel, Paraná', '2027-04-26', '2027-04-27', 280),
-    googleHotelsUrl: buildGoogleHotelsUrl('Cascavel PR', '2027-04-26', '2027-04-27')
+    bookingUrl: buildBookingUrl('Guarapuava, Paraná', '2027-04-26', '2027-04-27', 280),
+    googleHotelsUrl: buildGoogleHotelsUrl('Guarapuava PR', '2027-04-26', '2027-04-27')
   },
   {
-    id: 'campos-gerais',
-    city: 'Parada 2 na Estrada: Ponta Grossa / Carambeí (PR)',
+    id: 'pomerode',
+    city: 'Pomerode (SC) — Atrações Kids Imperdíveis',
     datesLabel: 'Ter 27/04 ➔ Qui 29/04/2027',
     checkin: '2027-04-27',
     checkout: '2027-04-29',
     nights: 2,
-    purpose: 'Coração dos Campos Gerais (a 1h30 de Curitiba): Parque Histórico de Carambeí, Vila Velha e Buraco do Padre.',
+    purpose:
+      'A cidade mais alemã do Brasil e um paraíso para crianças de 2 e 5 anos: Zoo Pomerode, Vila Encantada (Dinossauros) e Alles Park (Vila da Neve). Fica a apenas 2h30 de Curitiba!',
     suggestions: [
       {
-        name: 'Pousada Parque Histórico / Pousadas em Carambeí',
-        neighborhood: 'Carambeí',
-        estimatedNote: 'Pousadas familiares simples com café colonial',
-        highlights: ['Ao lado do Parque Histórico Holandês', 'Cidade calma e segura para crianças', 'Estacionamento grátis']
+        name: 'Pousada De Maas',
+        neighborhood: 'Centro / Próximo ao Zoo',
+        estimatedNote: 'Pousada familiar simples • Café colonial',
+        highlights: ['Quarto família amplo', 'Café da manhã incluso', 'Perto do Zoo e Vila Encantada']
       },
       {
-        name: 'Planaltos Select / Ibis Ponta Grossa',
-        neighborhood: 'Centro de Ponta Grossa',
-        estimatedNote: 'Diária econômica • Café da manhã incluso',
-        highlights: ['Base central para Vila Velha e Buraco do Padre', 'Fácil saída para Curitiba na quinta', 'Recepção 24h']
+        name: 'Pousada Pomerode / Pousada Casa Branca',
+        neighborhood: 'Centro / Testo Rega',
+        estimatedNote: 'Estilo enxaimel acolhedor • Diária econômica',
+        highlights: ['Jardim para as crianças brincarem', 'Estacionamento gratuito', 'Café da manhã caseiro']
+      },
+      {
+        name: 'Hotel Bergblick / Pousadas Familiares',
+        neighborhood: 'Centro de Pomerode',
+        estimatedNote: 'Fácil acesso a pé aos restaurantes e parques',
+        highlights: ['Ambiente super seguro', 'Ótimo custo-benefício fora da alta temporada de inverno']
       }
     ],
-    bookingUrl: buildBookingUrl('Ponta Grossa, Paraná', '2027-04-27', '2027-04-29', 280),
-    googleHotelsUrl: buildGoogleHotelsUrl('Ponta Grossa PR', '2027-04-27', '2027-04-29')
+    bookingUrl: buildBookingUrl('Pomerode, Santa Catarina', '2027-04-27', '2027-04-29', 280),
+    googleHotelsUrl: buildGoogleHotelsUrl('Pomerode SC', '2027-04-27', '2027-04-29')
   },
   {
     id: 'curitiba',
@@ -254,42 +262,42 @@ const ITINERARY_DAYS = [
   },
   {
     day: 'Seg 26/04 (Dia 3: Compras + Estrada)',
-    city: 'Foz / Paraguai ➔ Cascavel (PR)',
-    badge: 'Compras Paraguai + 140 km (2h)',
+    city: 'Foz / Paraguai ➔ Guarapuava ou Cascavel (PR)',
+    badge: 'Compras Paraguai + Parada Estrada',
     badgeColor: 'bg-amber-100 text-amber-800 border-amber-200',
     plan: [
-      '07h30 às 13h30: Compras em Ciudad del Este (Paraguai). Na segunda-feira é mais tranquilo que no sábado! Foque em shoppings seguros (Shopping China, Cellshop, Nissei) — melhor atravessar de van/Uber/táxi para não ter problema de seguro do carro alugado.',
-      '15h00: Almoce em Foz e pegue a BR-277 até Cascavel (apenas 2 horas de viagem, chega antes de escurecer).'
+      '07h30 às 13h30: Compras em Ciudad del Este (Paraguai). Na segunda-feira é mais tranquilo que no sábado! Atravesse de van/Uber/táxi (locadoras não autorizam entrar no Paraguai com o carro alugado).',
+      '14h30/15h00: Almoce em Foz e pegue a BR-277. Se quiser dirigir só 2h, durma em Cascavel (140 km). Se quiser dividir a viagem ao meio rumo a Pomerode, siga até Guarapuava (~4h30 / 385 km).'
     ]
   },
   {
-    day: 'Ter 27/04 (Parada 1 na Estrada)',
-    city: 'Cascavel ➔ Ponta Grossa / Carambeí',
-    badge: 'Zoológico + 360 km (4h30)',
+    day: 'Ter 27/04 (Chegada em Pomerode)',
+    city: 'Guarapuava/Cascavel ➔ Pomerode (SC)',
+    badge: 'Estrada + Vila Encantada',
     badgeColor: 'bg-indigo-100 text-indigo-800 border-indigo-200',
     plan: [
-      'Manhã (08h30–11h00): Zoológico Municipal de Cascavel (gratuito, muito arborizado e plano) e caminhada rápida no Lago Municipal.',
-      '11h30: Almoço e estrada pela BR-277 rumo a Ponta Grossa / Carambeí (com parada para café e esticar as pernas das crianças em Guarapuava).'
+      'Manhã: Se dormiu em Cascavel, passe rápido no Zoológico Municipal gratuito (08h30–10h00). Saindo de Guarapuava, são ~4h30 até Pomerode (via União da Vitória / São Bento do Sul).',
+      'Tarde em Pomerode: Check-in na pousada + passeio no Centro Enxaimel e Vila Encantada (parque temático com dinossauros gigantes e área de brincadeiras ao ar livre).'
     ]
   },
   {
-    day: 'Qua 28/04 (Parada 2 na Estrada)',
-    city: 'Carambeí & Vila Velha (PR)',
-    badge: 'Dia Lúdico nos Campos Gerais',
+    day: 'Qua 28/04 (Dia Inteiro em Pomerode)',
+    city: 'Pomerode (SC)',
+    badge: 'Zoo Pomerode + Alles Park (Neve)',
     badgeColor: 'bg-indigo-100 text-indigo-800 border-indigo-200',
     plan: [
-      'Manhã: Parque Histórico de Carambeí (vilarejo holandês cenográfico com casinhas, fazendinha, moinho e confeitaria — excelente para 2 e 5 anos).',
-      'Tarde: Parque Estadual de Vila Velha (formações rochosas gigantes) ou Buraco do Padre (passarela de madeira fácil até a cachoeira dentro da fenda).'
+      'Manhã: Zoo Pomerode (um dos melhores zoológicos do Brasil para crianças de 2 e 5 anos — plano, sombreado e fácil de andar com carrinho).',
+      'Tarde: Alles Park Pomerode (Vila da Neve com neve de verdade para brincar, carrossel, infláveis gigantes e kinderplatz) + parada na Fábrica de Chocolates Nugali (degustação e tour).'
     ]
   },
   {
     day: 'Qui 29/04 (Dia 1 em Curitiba)',
-    city: 'Ponta Grossa ➔ Curitiba (PR)',
-    badge: '115 km (1h30) + Jardim Botânico',
+    city: 'Pomerode ➔ Curitiba (PR)',
+    badge: '180 km (2h30) + Jardim Botânico',
     badgeColor: 'bg-sky-100 text-sky-800 border-sky-200',
     plan: [
-      'Manhã: Saída tranquila para Curitiba (1h30 de estrada, passando por Witmarsum se quiserem um café colonial alemão no caminho).',
-      'Tarde: Check-in no hotel + Jardim Botânico de Curitiba (estufa famosa e gramado plano) + Museu Oscar Niemeyer (Museu do Olho).'
+      'Manhã: Passeio rápido pela Rota do Enxaimel e saída tranquila às 09h30 rumo a Curitiba pela BR-101/BR-376 (~2h30 de viagem!).',
+      'Tarde em Curitiba: Chegada para o almoço + Check-in no hotel + Jardim Botânico de Curitiba (estufa famosa e gramado plano) + Museu Oscar Niemeyer (Museu do Olho).'
     ]
   },
   {
@@ -350,18 +358,18 @@ const RESTAURANTS = {
   ],
   estrada: [
     {
-      name: 'Confeitaria Koffiehuis (Parque de Carambeí)',
-      category: 'Temático Holandês',
-      highlight: 'Dentro do Parque Histórico de Carambeí: tortas holandesas, pratos típicos e ambiente seguro para crianças.',
-      priceRange: '~R$ 35 a R$ 70 / pessoa',
-      address: 'Av. dos Pioneiros, 4050 - Carambeí'
+      name: 'Torten Paradies (Pomerode)',
+      category: 'Café Colonial & Em Conta',
+      highlight: 'Um dos cafés coloniais e almoços mais famosos e econômicos de Pomerode, ótimo para famílias com crianças.',
+      priceRange: '~R$ 45 a R$ 70 / pessoa',
+      address: 'Rua XV de Novembro, 211 - Centro, Pomerode'
     },
     {
-      name: 'Restaurantes de Colônia Witmarsum',
-      category: 'Parada BR-277 • Café Colonial',
-      highlight: 'No caminho entre Ponta Grossa e Curitiba: cafés coloniais e almoços alemães em fazendas com gramado.',
-      priceRange: '~R$ 55 a R$ 80 / pessoa',
-      address: 'Palmeira (às margens da BR-277)'
+      name: 'Restaurantes do Alles Park & Centro Enxaimel (Pomerode)',
+      category: 'Temático Alemão • Kids',
+      highlight: 'Lanches rápidos, pratos típicos e área segura para os pequenos brincarem entre um passeio e outro.',
+      priceRange: '~R$ 40 a R$ 75 / pessoa',
+      address: 'Av. 21 de Janeiro - Centro, Pomerode'
     }
   ],
   curitiba: [
@@ -428,7 +436,7 @@ export default function App() {
                 Guia Oficial da Viagem • Família Monteiro
               </div>
               <h1 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                Foz + Compras ➔ Estrada Kids ➔ Curitiba
+                Foz + Compras ➔ Pomerode (SC) ➔ Curitiba
               </h1>
               <p className="text-slate-500 text-xs md:text-sm mt-0.5">
                 Planejamento completo com hotéis até R$ 280/dia (c/ café), carro IGU ➔ CWB e passeios para as crianças.
@@ -532,10 +540,10 @@ export default function App() {
                 </span>
                 <h3 className="font-extrabold text-slate-900 text-base mt-2 flex items-center gap-1.5">
                   <Baby className="w-4 h-4 text-indigo-600" />
-                  Estrada com Paradas Kids
+                  Parada Estrada + Pomerode (SC)
                 </h3>
                 <p className="text-xs text-slate-600 mt-1">
-                  1 noite em Cascavel (Zoológico gratuito) + 2 noites em Ponta Grossa/Carambeí (Parque Holandês, Vila Velha e Buraco do Padre).
+                  1 noite no caminho (Guarapuava ou Cascavel) + 2 noites em Pomerode (Zoo Pomerode, Vila Encantada dos Dinossauros e Alles Park).
                 </p>
               </div>
 
@@ -883,7 +891,7 @@ export default function App() {
               <div>
                 <h3 className="text-lg font-bold text-slate-900 mb-3 flex items-center gap-2">
                   <MapPin className="w-4 h-4 text-indigo-600" />
-                  Estrada & Campos Gerais (Carambeí / Witmarsum)
+                  Pomerode (SC) & Parada na Estrada
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {RESTAURANTS.estrada.map((r, i) => (
